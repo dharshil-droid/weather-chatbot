@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>🌦️ Weather Chatbot</h1>
+    <p>Ask me about the weather or climate of places. I only answer weather and climate questions.</p>
+
+    <details id="settings">
+      <summary>API keys</summary>
+      <label for="geminiKey">Gemini API key</label>
+      <input id="geminiKey" type="password" autocomplete="off">
+      <label for="weatherKey">OpenWeather API key</label>
+      <input id="weatherKey" type="password" autocomplete="off">
+      <button id="saveKeys" type="button">Save keys</button>
+      <small>Saved only in this browser.</small>
+    </details>
+
+    <div id="chat" aria-live="polite"></div>
+
+    <div id="examples">
+      <button type="button">What is the weather in Hyderabad?</button>
+      <button type="button">Is it raining in Delhi?</button>
+      <button type="button">What is the temperature in Mumbai?</button>
+      <button type="button">What is the weather like in Chennai?</button>
+    </div>
+
+    <form id="form">
+      <input id="message" aria-label="Ask about weather" placeholder="Example: What is the weather in Hyderabad?">
+      <button id="send">Ask</button>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

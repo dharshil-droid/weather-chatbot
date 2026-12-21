@@ -1,0 +1,20 @@
+:root { --bg:#e8f1f8; --card:#fff; --text:#132638; --line:#b8cddd; --accent:#14639e; color-scheme:light dark; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#0e1b27; --card:#172939; --text:#e6f0f8; --line:#31495e; --accent:#2b7fc0; }
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 system-ui, sans-serif; }
+main { max-width:640px; margin:0 auto; padding:24px 16px; }
+h1 { margin:0; }
+details, .msg { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+label, small { display:block; margin-top:8px; }
+input { width:100%; padding:10px; border:1px solid var(--line); border-radius:8px; background:var(--card); color:var(--text); font:inherit; }
+button { padding:10px 14px; border:0; border-radius:8px; background:var(--accent); color:#fff; font:inherit; cursor:pointer; }
+button:disabled { opacity:.6; }
+#saveKeys { margin-top:10px; }
+#chat { display:flex; flex-direction:column; gap:10px; margin:16px 0; }
+.msg { max-width:85%; white-space:pre-line; align-self:flex-start; }
+.msg.user { align-self:flex-end; background:var(--accent); color:#fff; }
+#examples { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+#examples button { background:var(--card); color:var(--text); border:1px solid var(--line); font-size:14px; }
+#form { display:flex; gap:8px; }
